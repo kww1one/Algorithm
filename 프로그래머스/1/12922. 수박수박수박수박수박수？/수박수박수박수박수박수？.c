@@ -11,7 +11,7 @@ char* solution(int n) {
         strcpy(answer + 3*i, "수");
         
         if (i+2>n) break;
-        strcpy(answer + 3*(i+1), "박");
+        else strcpy(answer + 3*(i+1), "박");
         
     }
     
